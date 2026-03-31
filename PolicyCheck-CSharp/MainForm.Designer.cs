@@ -33,18 +33,19 @@
             // 
             // TextBox
             // 
-            this.TextBox.Location = new System.Drawing.Point(12, 12);
+            this.TextBox.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.TextBox.Location = new System.Drawing.Point(0, 0);
             this.TextBox.Multiline = true;
             this.TextBox.Name = "TextBox";
             this.TextBox.ScrollBars = System.Windows.Forms.ScrollBars.Horizontal;
-            this.TextBox.Size = new System.Drawing.Size(698, 191);
+            this.TextBox.Size = new System.Drawing.Size(979, 610);
             this.TextBox.TabIndex = 1;
             // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(722, 215);
+            this.ClientSize = new System.Drawing.Size(979, 610);
             this.Controls.Add(this.TextBox);
             this.Name = "MainForm";
             this.ShowIcon = false;
